@@ -35,7 +35,7 @@ class PratyushSingh:
     role        = "Full Stack AI Engineer"
     education   = "B.Tech CSE @ Manipal University Jaipur (2023–27)"
     experience  = "AI Content Curation Intern @ My Equation"
-    location    = "Jaipur, India 🇮🇳"
+    location    = "Jaipur, India "
     
     interests   = [
         "LLM Orchestration & Agentic AI",
@@ -47,7 +47,7 @@ class PratyushSingh:
     currently   = "Building DevOnboard — AI-powered dev onboarding"
     open_to     = ["SWE Internships", "AI/ML Roles", "Research Collab"]
     
-    fun_fact    = "I reduced onboarding time from weeks to hours with AI 🤯"
+    fun_fact    = "I reduced onboarding time from weeks to hours with AI "
 ```
 
 <br clear="right"/>
@@ -64,7 +64,7 @@ class PratyushSingh:
 -  **DevOnboard** — LLM-powered developer onboarding platform (FastAPI + React + OpenRouter)
 -  **Real-time Object Detection** pipeline using YOLOv8
 -  **Medical Imaging AI** — Expanding retinopathy dataset to 10K+ images
-- 🔗 **LangChain/LangGraph** agentic workflows
+-  **LangChain/LangGraph** agentic workflows
 
 </td>
 <td width="50%">
@@ -155,16 +155,16 @@ class PratyushSingh:
 | **Stack** | FastAPI · React.js · OpenRouter API · PostgreSQL · Docker |
 | **AI Features** | GitHub repo analysis · Auto README generation · Setup guide creation · Architecture docs |
 | **Impact** | 10x faster onboarding · Zero manual documentation needed |
-| **Status** | 🟢 Active Development |
+| **Status** |  Active Development |
 
 ```
-🔧 Architecture:  React Frontend → FastAPI Backend → OpenRouter (LLM) → GitHub API
-📊 Features:      Repo Analysis  |  Doc Generation  |  Setup Automation  |  CI/CD Integration
+ Architecture:  React Frontend → FastAPI Backend → OpenRouter (LLM) → GitHub API
+ Features:      Repo Analysis  |  Doc Generation  |  Setup Automation  |  CI/CD Integration
 ```
 
 ---
 
-### 🏥 Diabetic Retinopathy Detection — Healthcare AI
+###  Diabetic Retinopathy Detection — Healthcare AI
 
 > *"Deep learning system achieving clinical-grade accuracy on retinal disease detection"*
 
@@ -244,7 +244,7 @@ class PratyushSingh:
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
